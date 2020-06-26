@@ -9,4 +9,4 @@ The theme supports:
   * Customizable menus in the header and footer
   * Customizable sidebars, both left and right
 
-To add your own bootstrap 5 elements into your pages, grab the `http://github.com/nomadjimbob/mikioplugin`
+To add your own bootstrap 5 elements into your pages, grab the [Mikio Plugin](http://github.com/nomadjimbob/mikioplugin)
