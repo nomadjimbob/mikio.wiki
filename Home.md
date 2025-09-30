@@ -62,6 +62,9 @@ Common toggles:
   - DO
   - VersionSwitcher
 
+> [!NOTE] 
+> **Comment Syntax support** converts custom control macros such as the Mikio macro `~~hero-image ...~~` into comments. If you plan to use this extension on your site, you will need to use the alternative macro format of `-~hero-image ...~-` for Mikio to detect the information.
+
 ---
 
 ## Contributing & Support
