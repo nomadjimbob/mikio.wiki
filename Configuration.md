@@ -54,10 +54,7 @@ Special pages:
 - `tagsShowHero` - show tags in hero  
 - `tagsConsolidate` - consolidate tags from current page  
 
-Macros:  
-- `~~hero-subtitle TEXT~~`  
-- `~~hero-image URL~~`  
-- `~~hero-colors BG TITLE SUBTITLE BREADCRUMB_TEXT BREADCRUMB_HOVER~~`
+👉 See [Macros](./Macros) for controlling hero subtitles, hero images, hero colours, hiding elements, and more.
 
 ---
 
