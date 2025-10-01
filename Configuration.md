@@ -1,5 +1,3 @@
-# Configuration Guide
-
 Mikio exposes many options in **Admin → Configuration Manager → Template (mikio)**.  
 This page documents all available settings, grouped by function.
 
