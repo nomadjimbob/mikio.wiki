@@ -1,5 +1,3 @@
-# Hero Element
-
 The **Hero** is the large banner block displayed at the top of your DokuWiki pages when using Mikio.  
 It’s designed to give each page a strong visual identity with a **title, optional subtitle, image, and colours**.
 
