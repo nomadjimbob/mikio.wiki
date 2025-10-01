@@ -1,5 +1,3 @@
-# Mikio — DokuWiki Template
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/nomadjimbob/mikio/main/images/screenshot.png" alt="Mikio screenshot" width="880">
 </p>
